@@ -1,0 +1,7 @@
+{
+  "name": "AutoReceipt Flow",
+  "description": "An intelligent automation simulator that parses receipts from a chat interface, uploads them to a simulated cloud drive, and organizes extracted data into a spreadsheet using Gemini AI.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
